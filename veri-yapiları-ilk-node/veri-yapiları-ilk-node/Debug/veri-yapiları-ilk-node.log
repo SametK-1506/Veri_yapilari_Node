@@ -1,0 +1,3 @@
+﻿  ilk-dugum.cpp
+MSVCRTD.lib(exe_main.obj) : error LNK2019: çözümlenmemiş dış sembol _main için "int __cdecl invoke_main(void)" (?invoke_main@@YAHXZ) işlevinde başvuruldu
+C:\Users\Samet\Desktop\veri-yapiları\veri-yapiları-ilk-node\Debug\veri-yapiları-ilk-node.exe : fatal error LNK1120: 1 çözümlenmemiş dışlar
