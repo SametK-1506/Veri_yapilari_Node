@@ -96,8 +96,8 @@ public:
 		temp->next = NULL;
 		delete tail;
 		tail = temp;
-		//delete temp;  bunu silmiyomuşuz bu adresi faaln değil direkt işaret ettiği yeri siliyomuş zaten bu da pointer olduğu için  BELLEKDE YER DE KAPLAMIYOMUŞ HARBİDEN LAN NİYE SİLDİM BEN BUNU
-
+		//delete temp;  bunu silmiyomuÃ¾uz bu adresi faaln deÃ°il direkt iÃ¾aret ettiÃ°i yeri siliyomuÃ¾ zaten bu da pointer olduÃ°u iÃ§in  BELLEKDE YER DE KAPLAMIYOMUÃ HARBÃDEN LAN NÃYE SÃLDÃM BEN BUNU
+		count--;
 	}
 
 
